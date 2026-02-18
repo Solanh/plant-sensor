@@ -136,7 +136,7 @@ PI = "raspberrypi"  # Change to your MQTT broker's hostname/IP
   - Set schedules for automatic operation
 - **Device Naming**: Assign custom names to your plants
 - **Schedule Configuration**: Set start and end times for automatic grow light operation
-- **Manual Override**: Temporarily override scheduled settings (15ms override period)
+- **Manual Override**: Temporarily override scheduled settings
 
 ### MQTT Topics
 
